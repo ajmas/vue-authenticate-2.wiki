@@ -6,4 +6,4 @@ In addition to the OAuth providers included, additional configurations are liste
 
  - [Discord](discord-oauth)
 
-Please do contribute any additional provider configurations (see here for [supported properties](OAuth Provider Configuration)).
+Please do contribute any additional provider configurations - see here for [supported properties](OAuth-Provider-Configuration).
