@@ -6,7 +6,7 @@ gitlab: {
   redirectUri: '',
   name: 'gitlab',
   url: '/auth/gitlab',
-  authorizationEndpoint: 'https://docs.gitlab.com/ee/api/oauth2.html',
+  authorizationEndpoint: 'https://gitlab.example.com/oauth/authorize',
   requiredUrlParams: ['display', 'scope'],
   scope: [],
   scopeDelimiter: ',',
