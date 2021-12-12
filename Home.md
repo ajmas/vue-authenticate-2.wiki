@@ -4,6 +4,7 @@
 
 In addition to the OAuth providers included, additional configurations are listed below:
 
- - [Discord](discord-oauth)
+ - [Discord](Discord-OAuth)
+ - [GitLab](GitLab-OAuth)
 
 Please do contribute any additional provider configurations - see here for [supported properties](OAuth-Provider-Configuration).
