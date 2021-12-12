@@ -1,5 +1,3 @@
-# OAuth Discord
-
 Configuration Discord, which is based on OAuth2. For additional Discord specific values, please see their [documentation](https://discord.com/developers/docs/topics/oauth2). 
 
 ```js
