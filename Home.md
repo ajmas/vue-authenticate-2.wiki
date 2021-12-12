@@ -4,4 +4,4 @@
 
 In addition to the OAuth providers included, additional configurations are listed below. Please do contribute any additional provider configutrations:
 
- - [Discord](oauth/discord)
+ - [Discord](oauth-discord)
