@@ -1,3 +1,5 @@
+*Note: configured, but not yet tested*
+
 Configuration GitLab, which is based on OAuth2. For additional GitLab specific values, please see their [documentation](https://docs.gitlab.com/ee/api/oauth2.html). 
 
 ```js
