@@ -1,4 +1,4 @@
-Configuration Discord, which is based on OAuth2. For additional Discord specific values, please see their [documentation](https://docs.gitlab.com/ee/api/oauth2.html). 
+Configuration GitLab, which is based on OAuth2. For additional GitLab specific values, please see their [documentation](https://docs.gitlab.com/ee/api/oauth2.html). 
 
 ```js
 gitlab: {
@@ -19,4 +19,4 @@ gitlab: {
 ## References
 
  - [Vue Authenticate Provider Configuration](https://github.com/ajmas/vue-authenticate/blob/master/docs/providers.md)
- - [Discord OAuth2](https://docs.gitlab.com/ee/api/oauth2.html)
+ - [GitLab OAuth2](https://docs.gitlab.com/ee/api/oauth2.html)
