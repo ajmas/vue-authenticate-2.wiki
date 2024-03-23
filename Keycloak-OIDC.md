@@ -1,18 +1,21 @@
 *Note: configured, but not yet tested*
 
-Configuration Keycloak, which is based on OpenID (OIDCS). For additional GitLab specific values, please see their [documentation](https://docs.gitlab.com/ee/api/oauth2.html). 
+Configuration Keycloak, which is based on OpenID (OIDC).
 
-*Note, if you are using a self-hosted version of GitLab, then you you should adjust the URL for `authorizationEndpoint` as
-appropriate.*
+Adjust scope values according to your needs.
 
-Adjust scope values according to your needs
+The `authorizationEndpoint` format with Keycloak:
+
+```
+https://<keycloak hostname>/realms/<keycloak realm>/protocol/openid-connect/auth
+```
 
 ```js
-gitlab: {
-  clientId: '',
-  redirectUri: '',
+keycloak: {
+  clientId: '', // the clientId that is registered with your Keycloak server
+  redirectUri: '', // the path of your app which will be receiving the call back from Keycloak
   name: 'keycloak',
-  url: '/auth/keycloak',
+  url: '/auth/keycloak', 
   authorizationEndpoint: 'https://keycloakurl.com/realms/yourrealm/protocol/openid-connect/auth',
   requiredUrlParams: ['display', 'scope'],
   scope: ['read_user', 'profile'],
