@@ -6,5 +6,6 @@ In addition to the OAuth providers included, additional configurations are liste
 
  - [Discord](Discord-OAuth)
  - [GitLab](GitLab-OAuth)
+ - [Keycloak](Keycloak-OIDC)
 
 Please do contribute any additional provider configurations - see here for [supported properties](OAuth-Provider-Configuration).
